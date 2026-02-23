@@ -1,0 +1,12 @@
+package org.example;
+
+public class Main {
+    public static void main(String[] args) {
+        // Це вимога пункту 2.b
+        System.out.println("Hello! It is a new project!!!");
+        
+        // Це перевірка твоєї логіки з пункту 2.c
+        Calculator calc = new Calculator();
+        System.out.println("Результат множення: " + calc.multiply(10, 5));
+    }
+}
